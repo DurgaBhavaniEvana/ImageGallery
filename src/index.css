@@ -1,0 +1,49 @@
+#imageConatiner{
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px;
+}
+#imageConatiner #img img{
+    width: 300px;
+    height: 180px;
+    border-radius: 20px;
+}
+#imageConatiner #img {
+    border-radius: 20px;
+    overflow: hidden;
+}
+#imageConatiner #img img:hover{
+    transform: scale(1.5);
+    transition: 1s;
+}
+#search{
+    width: 360px;
+    height: 30px;
+    margin-bottom: 20px;
+    background-color: black;
+    outline: none;
+    border: none;
+    color: white;
+    font-size: 17px;
+    border-radius: 10px;
+}
+#search::placeholder{
+    color: aliceblue;
+    font-size: 17px;
+}
+#search-container{
+    text-align: center;
+}
+
+/*shimmer effect*/
+#shimmer-container{
+   display: flex;
+    flex-wrap: wrap;
+    gap:20px; 
+}
+#shimmer-container .shimmer-cards{
+    width: 300px;
+    height: 180px;
+    border-radius: 20px;
+    background-color: rgb(182, 178, 178);
+}
