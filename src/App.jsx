@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import FetchingImages from './FetchingImages';
-import FetchingProducts from './FetchingProducts';
+
 
 const App = () => {
   // let [images,setImages]=useState([]);
@@ -40,8 +40,7 @@ const App = () => {
     //     {images.map(image=><div id="img"><img src={image.webformatURL} alt={image.user}></img></div>)}
     //    </div>}
     // </div>
-    // <FetchingImages/>
-    <FetchingProducts/>
+    <FetchingImages/>
   )
 }
 
